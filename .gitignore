@@ -1,0 +1,8 @@
+# Compiled binaries
+*.exe
+*.o
+*.obj
+*.out
+
+# Visual Studio Code workspace settings (optional/cache)
+.vscode/
